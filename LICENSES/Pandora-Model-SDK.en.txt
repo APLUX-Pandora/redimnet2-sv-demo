@@ -1,0 +1,9 @@
+APLUX Pandora Model & SDK Adaptation Terms
+
+Copyright 2026 APLUX.
+
+The Pandora-adapted model files (AIDEM format) and proprietary adaptation
+artifacts are provided for evaluation and deployment on supported Qualcomm
+platforms with Aidlux LMS activation. Original upstream model weights and open-
+source code retain their respective upstream licenses as stated in NOTICE and
+LICENSES/.

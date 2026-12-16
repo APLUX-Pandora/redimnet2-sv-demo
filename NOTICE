@@ -1,0 +1,17 @@
+Pandora ReDimNet2-B6 Speaker Verification Demo
+Copyright 2026 APLUX
+
+Original integration code, SDK bindings, examples, synthetic sample audio
+clips under examples/audio/, and documentation are licensed under the Apache
+License, Version 2.0 (see LICENSE and LICENSES/Apache-2.0.txt).
+
+Bundled first-party components:
+- pandora-runtime Python wheel (sdk/wheels/pandora_runtime-*.whl): Copyright 2026 APLUX,
+  Apache License, Version 2.0 (see LICENSE and the LICENSE/NOTICE files inside the wheel).
+
+Third-party components included or statically linked:
+- ReDimNet2 (PalabraAI/redimnet2, ID R&D): MIT License (LICENSES/MIT-ReDimNet2.txt)
+- dr_libs (dr_wav, dr_flac, dr_mp3, David Reid): Public Domain / MIT-0
+- nlohmann/json (JSON for Modern C++, Niels Lohmann): MIT License (LICENSES/MIT-nlohmann-json.txt)
+- OpenSSL (statically linked libcrypto): Apache License 2.0 (LICENSES/OpenSSL.txt)
+- Qualcomm AI Engine Direct (QNN) runtime libraries: see sdk/lib/qnn248/QNN_NOTICE.txt
